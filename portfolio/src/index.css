@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: Outfit;
+}
+
+@theme {
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f9f9fa;
+  --color-bg-card: ;
+}
