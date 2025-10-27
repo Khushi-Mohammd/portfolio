@@ -31,19 +31,19 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition duration-300 px-[7vw] md:px-[7vw] lg:px-[20vw] ${
+      className={`fixed top-0 left-0 w-full z-50 transition duration-300 px-[7vw] md:px-[7vw] lg:px-[20vw] ${
         isScrolled
-          ? "bg-[#050414]/50 backdrop-blur-md shadow-md"
+          ? "bg-primary/50 backdrop-blur-md shadow-md"
           : "bg-transparent"
       }`}
     >
       <div className="text-white py-5 flex justify-between items-center">
         <div className="text-lg font-semibold cursor-pointer">
-          <span className="text-[#8245ec]">&lt;</span>
+          <span className="text-accent">&lt;</span>
           <span className="text-white">Khushi</span>
-          <span className="text-[#8245ec]">/</span>
+          <span className="text-accent">/</span>
           <span className="text-white">Mohammd</span>
-          <span className="text-[#8245ec]">&gt;</span>
+          <span className="text-accent">&gt;</span>
         </div>
 
         {/* menu items */}
@@ -51,8 +51,8 @@ const Navbar = () => {
           {menuItems.map((item) => (
             <li
               key={item.id}
-              className={`cursor-pointer hover:text-[#8245ec] ${
-                activeSection === item.id ? "text-[#8245ec]" : ""
+              className={`cursor-pointer hover:text-accent ${
+                activeSection === item.id ? "text-accent" : ""
               }`}
             >
               <button onClick={() => handleMenuItemClick(item.id)}>
@@ -68,7 +68,7 @@ const Navbar = () => {
             href="https://github.com/khushi-mohammd"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-gray-300 hover:text-accent"
           >
             <FaGithub size={24} />
           </a>
@@ -77,7 +77,7 @@ const Navbar = () => {
             href="https://www.linkedin.com/in/khushimohammd"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-gray-300 hover:text-accent"
           >
             <FaLinkedin size={24} />
           </a>
@@ -87,12 +87,12 @@ const Navbar = () => {
         <div className="md:hidden">
           {isNavOpen ? (
             <FiX
-              className="text-3xl text-[#8245ec] cursor-pointer"
+              className="text-3xl text-accent cursor-pointer"
               onClick={() => setIsNavOpen(false)}
             />
           ) : (
             <FiMenu
-              className="text-3xl text-[#8245ec] cursor-pointer"
+              className="text-3xl text-accent cursor-pointer"
               onClick={() => setIsNavOpen(true)}
             />
           )}
@@ -101,13 +101,13 @@ const Navbar = () => {
 
       {/* small screen menu items */}
       {isNavOpen && (
-        <div className="absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#050414]/50 backdrop-blur-lg z-50 rounded-lg shadow-lg md:hidden">
+        <div className="absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-primary/50 backdrop-blur-lg z-50 rounded-lg shadow-lg md:hidden">
           <ul className="flex flex-col items-center space-y-4 py-4 text-gray-300">
             {menuItems.map((item) => (
               <li
                 key={item.id}
                 className={`cursor-pointer hover:text-white ${
-                  activeSection === item.id ? "text-[#8245ec]" : ""
+                  activeSection === item.id ? "text-accent" : ""
                 }`}
               >
                 <button onClick={() => handleMenuItemClick(item.id)}>
