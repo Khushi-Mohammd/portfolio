@@ -1,14 +1,10 @@
 // Skills Section Logo's
 import htmlLogo from "./tech_logo/html.png";
 import cssLogo from "./tech_logo/css.png";
-import sassLogo from "./tech_logo/sass.png";
 import javascriptLogo from "./tech_logo/javascript.png";
 import reactjsLogo from "./tech_logo/reactjs.png";
-import angularLogo from "./tech_logo/angular.png";
 import reduxLogo from "./tech_logo/redux.png";
-import nextjsLogo from "./tech_logo/nextjs.png";
 import tailwindcssLogo from "./tech_logo/tailwindcss.png";
-import gsapLogo from "./tech_logo/gsap.png";
 import materialuiLogo from "./tech_logo/materialui.png";
 import bootstrapLogo from "./tech_logo/bootstrap.png";
 import springbootLogo from "./tech_logo/springboot.png";
@@ -60,14 +56,10 @@ export const SkillsInfo = [
     skills: [
       { name: "HTML", logo: htmlLogo },
       { name: "CSS", logo: cssLogo },
-      { name: "SASS", logo: sassLogo },
       { name: "JavaScript", logo: javascriptLogo },
       { name: "React JS", logo: reactjsLogo },
-      { name: "Angular", logo: angularLogo },
       { name: "Redux", logo: reduxLogo },
-      { name: "Next JS", logo: nextjsLogo },
       { name: "Tailwind CSS", logo: tailwindcssLogo },
-      { name: "GSAP", logo: gsapLogo },
       { name: "Material UI", logo: materialuiLogo },
       { name: "Bootstrap", logo: bootstrapLogo },
     ],
@@ -75,27 +67,13 @@ export const SkillsInfo = [
   {
     title: "Backend",
     skills: [
-      { name: "Springboot", logo: springbootLogo },
       { name: "Node JS", logo: nodejsLogo },
       { name: "Express JS", logo: expressjsLogo },
       { name: "MySQL", logo: mysqlLogo },
       { name: "MongoDB", logo: mongodbLogo },
-      { name: "Firebase", logo: firebaseLogo },
-      { name: "PostgreSQL", logo: postgreLogo },
     ],
   },
-  {
-    title: "Languages",
-    skills: [
-      { name: "C", logo: cLogo },
-      { name: "C++", logo: cppLogo },
-      { name: "Java", logo: javaLogo },
-      { name: "Python", logo: pythonLogo },
-      { name: "C-Sharp", logo: csharpLogo },
-      { name: "JavaScript", logo: javascriptLogo },
-      { name: "TypeScript", logo: typescriptLogo },
-    ],
-  },
+
   {
     title: "Tools",
     skills: [

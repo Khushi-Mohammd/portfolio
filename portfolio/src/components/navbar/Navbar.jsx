@@ -19,6 +19,19 @@ const Navbar = () => {
   const handleMenuItemClick = (sectionId) => {
     setActiveSection(sectionId);
     setIsNavOpen(false);
+
+    const section = document.getElementById(sectionId);
+    if (section) {
+      const navEl = document.querySelector("nav");
+      const navHeight = navEl ? navEl.getBoundingClientRect().height : 0;
+      // compute top position minus navbar height (plus small gap)
+      const top =
+        section.getBoundingClientRect().top +
+        window.pageYOffset -
+        navHeight -
+        8;
+      window.scrollTo({ top, behavior: "smooth" });
+    }
   };
 
   const menuItems = [
