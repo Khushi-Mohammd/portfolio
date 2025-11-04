@@ -1,8 +1,7 @@
 import Navbar from "./components/navbar/Navbar";
 import About from "./components/about/About";
 import Skills from "./components/skills/Skills";
-import Experience from "./components/experience/Experience";
-import Work from "./components/work/Work";
+import Projects from "./components/projects/Projects";
 import Education from "./components/education/Education";
 import Contact from "./components/contact/Contact";
 import Footer from "./components/footer/Footer";
@@ -22,8 +21,7 @@ function App() {
         <Navbar />
         <About />
         <Skills />
-        <Experience />
-        <Work />
+        <Projects />
         <Education />
         <Contact />
         <Footer />
