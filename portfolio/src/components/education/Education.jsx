@@ -8,10 +8,10 @@ const Education = () => {
       className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans skills-gradient clip-path-custom-2"
     >
       {/* title */}
-      <div className="text-center mb-8">
-        <h2 className="text-3xl sm:text-4xl font-bold text-white">EDUCATION</h2>
+      <div className="text-center mb-16">
+        <h2 className="text-4xl font-bold text-white">EDUCATION</h2>
 
-        <div className="w-24 h-1 bg-accent mx-auto mt-2"></div>
+        <div className="w-32 h-1 bg-accent mx-auto mt-2"></div>
 
         <p className="text-gray-400 mt-4 text-lg font-semibold">
           My education has been a journey of learning and development. Here are
